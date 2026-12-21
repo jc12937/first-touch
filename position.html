@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>First Touch | Positions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="practice.html">Practice</a></li>
+            </ul>
+            <a class="logo" href="index.html">FIRST TOUCH</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Find Your Place on the Court</h1>
+            <p>Every volleyball position plays an important role. Answer a few questions to discover which position you might enjoy playing.</p>
+
+            <img src="images/6-positions.jpg"
+                 srcset="images/6-positions-2x.jpg 2x"
+                 width="600" height="400"
+                 alt="Volleyball players in different court positions">
+        </section>
+
+        <section class="light-blue quiz-section">
+            <h2>Find Your Position</h2>
+
+            <form id="position-quiz">
+
+                <fieldset>
+                    <legend>1. What do you enjoy most?</legend>
+
+                    <label>
+                        <input type="radio" name="q1" value="setter" required>
+                        Organizing and leading the team
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="outside">
+                        Attacking and playing all around
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="opposite">
+                        Powerful attacking
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="middle">
+                        Blocking at the net
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="libero">
+                        Defending and receiving
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. What is your preferred playing style?</legend>
+
+                    <label>
+                        <input type="radio" name="q2" value="setter" required>
+                        Strategic
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="outside">
+                        Versatile
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="opposite">
+                        Offensive
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="middle">
+                        Quick at the net
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="libero">
+                        Defensive
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Which skill would you like to improve?</legend>
+
+                    <label>
+                        <input type="radio" name="q3" value="setter" required>
+                        Setting
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="outside">
+                        Hitting and passing
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="opposite">
+                        Right-side attacking
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="middle">
+                        Blocking
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="libero">
+                        Receiving and digging
+                    </label>
+                </fieldset>
+
+                <button type="submit">Find My Position</button>
+            </form>
+        </section>
+
+        <section class="dark-blue result-section">
+            <h2>Your Position</h2>
+
+            <h3 id="result-title">Ready to find out?</h3>
+
+            <p id="result-description" aria-live="polite">
+                Complete the questionnaire to discover your recommended position.
+            </p>
+
+            <a class="button" href="practice.html">Start Practicing</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>FIRST TOUCH | Volleyball for Everyone</p>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+@font-face {
+    font-family: "CustomFont";
+    src: url("fonts/SpaceMono-Regular.ttf") format("woff2");
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FFFFFF;
+    color: #000000;
+    font-family: "CustomFont", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+
+a:link {
+    color: #1470AF;
+}
+
+a:visited {
+    color: #124B75;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:active {
+    color: #000000;
+}
+
+.hero {
+    background-image: url("images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a:link,
+nav a:visited {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a:active {
+    color: #8EB6DC;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.intro {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 60px 15%;
+}
+
+.light-blue {
+    background-color: #8EB6DC;
+    color: #000000;
+}
+
+.dark-blue {
+    background-color: #1470AF;
+    color: #FFFFFF;
+}
+
+
+.button,
+button {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 12px 24px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.quiz-section {
+    text-align: center;
+}
+
+#position-quiz {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    text-align: left;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #1470AF;
+}
+
+
+.result-section {
+    text-align: center;
+}
+
+#result-title {
+    font-size: 32px;
+}
+
+#result-description {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.fundamentals {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+.skill-card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.skill-card img {
+    width: 100%;
+}
+
+
+video {
+    max-width: 100%;
+}
+
+footer {
+    background-color: #EAEAEE;
+    text-align: center;
+    padding: 20px;
+}
+
+.content-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.content-section > img {
+    grid-row: span 3;
+}
+
+@media only screen and (max-width: 768px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    section {
+        padding: 30px 20px;
+    }
+
+
+    .hero {
+        min-height: 300px;
+    }
+
+
+    nav {
+        flex-direction: column-reverse;
+        gap: 15px;
+        padding: 15px;
+        background-color: #10104B;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+
+    .intro {
+        padding: 30px 20px;
+    }
+
+
+    .content-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .content-section > img,
+    .content-section > video {
+        width: 100%;
+    }
+
+    .content-section > div {
+        width: 100%;
+    }
+
+
+    .fundamentals {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+
+    #position-quiz {
+        padding: 20px;
+    }
+
+    legend {
+        font-size: 18px;
+    }
+
+    .button,
+    button {
+        min-height: 44px;
+    }
+
+    #result-title {
+        font-size: 24px;
+    }
+}
